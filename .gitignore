@@ -2,7 +2,7 @@ dist/
 micoprompt.txt
 prompt.txt
 prompt-*.txt
-
+**/micoprompt*
 .idea/
 .vscode/
 *.swp
